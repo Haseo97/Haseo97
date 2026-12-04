@@ -37,21 +37,21 @@
 ### 📌 Featured Projects
 
 <p>
-  <a href="https://github.com/Haseo97/Avalon-Clang-12.0.0"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Haseo97&repo=Avalon-Clang-12.0.0&theme=calm" alt="Avalon-Clang-12.0.0" /></a>
-  <a href="https://github.com/Haseo97/kernel_pendulum_sdm845"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Haseo97&repo=kernel_pendulum_sdm845&theme=calm" alt="kernel_pendulum_sdm845" /></a>
-  <a href="https://github.com/Haseo97/msm-4.14"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Haseo97&repo=msm-4.14&theme=calm" alt="msm-4.14" /></a>
-  <a href="https://github.com/Haseo97/android_kernel_xiaomi_msm8940"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Haseo97&repo=android_kernel_xiaomi_msm8940&theme=calm" alt="android_kernel_xiaomi_msm8940" /></a>
+  <a href="https://github.com/Haseo97/Avalon-Clang-12.0.0"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Haseo97&repo=Avalon-Clang-12.0.0&theme=github_dark" alt="Avalon-Clang-12.0.0" /></a>
+  <a href="https://github.com/Haseo97/kernel_pendulum_sdm845"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Haseo97&repo=kernel_pendulum_sdm845&theme=github_dark" alt="kernel_pendulum_sdm845" /></a>
+  <a href="https://github.com/Haseo97/msm-4.14"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Haseo97&repo=msm-4.14&theme=github_dark" alt="msm-4.14" /></a>
+  <a href="https://github.com/Haseo97/android_kernel_xiaomi_msm8940"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Haseo97&repo=android_kernel_xiaomi_msm8940&theme=github_dark" alt="android_kernel_xiaomi_msm8940" /></a>
 </p>
 
 ### 📊 GitHub Stats
 
 <p>
-  <a href="https://github.com/Haseo97"><img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Haseo97&theme=calm&layout=compact&show_icons=true" alt="Haseo97 gitstats" /></a>
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Haseo97&theme=calm&layout=compact" alt="Favorite languages" />
+  <a href="https://github.com/Haseo97"><img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Haseo97&theme=github_dark&layout=compact&show_icons=true" alt="Haseo97 gitstats" /></a>
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Haseo97&theme=github_dark&layout=compact" alt="Favorite languages" />
 </p>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=Haseo97&theme=calm" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Haseo97&theme=github_dark" alt="GitHub streak" />
 </p>
 
 ---
